@@ -28,7 +28,7 @@ Launching the utility: 2 possible methods
 1 - With the user parameters, GoldenGate password of the Service Manager and properties file as parameters:
 
 
-     java -jar getOggReport.jar userOgg passwordOgg oggConnect.properties
+     java -jar getOggReport.jar userOgg passwordOgg oggConnect
 
 ![image](https://github.com/StephaneBraun/Retrieve-GoldenGate-Report-API-non-secure-/assets/119328984/e4e658af-7874-4e70-989b-40d2def7ed57)
 
