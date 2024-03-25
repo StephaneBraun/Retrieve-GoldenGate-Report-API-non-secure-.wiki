@@ -23,15 +23,21 @@ Launching the utility: 2 possible methods
 1 - With the user parameters, GoldenGate password of the Service Manager and properties file as parameters:
 
 
-java -jar getOggReport.jar userOgg passwordOgg oggConnect.properties
+     java -jar getOggReport.jar userOgg passwordOgg oggConnect.properties
+
+![image](https://github.com/StephaneBraun/Retrieve-GoldenGate-Report-API-non-secure-/assets/119328984/e4e658af-7874-4e70-989b-40d2def7ed57)
 
 
 2 - With prompt command for the user, GoldenGate password from the Service Manager and properties file:
 
      java -jar getOggReport.jar
 
+![image](https://github.com/StephaneBraun/Retrieve-GoldenGate-Report-API-non-secure-/assets/119328984/d1b9aaad-faf9-4aaf-96bc-786eb5795646)
 
 
 The utility will automatically create under the directory declared via the defaultDir variable a subdirectory OGG_REPORT_yyyy_mm_dd_hh_mi_ss, and subdirectories corresponding to the name of the GoldenGate deployment
+
+![image](https://github.com/StephaneBraun/Retrieve-GoldenGate-Report-API-non-secure-/assets/119328984/521d742b-20f0-4076-9b49-7cb3645fa6f9)
+
 
 
