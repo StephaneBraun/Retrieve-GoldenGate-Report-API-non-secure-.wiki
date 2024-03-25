@@ -5,9 +5,14 @@ Prerequisites:
 - JDK 1.8 minimum
 - Have a properties file in the jar launch directory. Example oggConnect.properties
 
+      oggUrl=http:// ip adress or alias hostname:service manager port
+      defaultDir=output directory
 
-oggUrl=http://ip or alias:service manager port
-defaultDir=/app/temp
+  Example: 
+
+      oggUrl=http://localhost:7000
+      defaultDir=/u01/goldengate/reports
+
  
 This file contains 2 parameters:
 - The connection chain to the GoldenGate service manager
